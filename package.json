@@ -1,0 +1,34 @@
+{
+  "name": "finance-sdk",
+  "version": "1.0.0",
+  "description": "A comprehensive personal finance SDK for managing transactions, budgets, accounts, reminders and statistics",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "clean": "node -e \"try { require('fs').rmSync('dist', { recursive: true }) } catch(e) {}\"",
+    "prebuild": "npm run clean",
+    "dev": "tsc --watch",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "keywords": [
+    "finance",
+    "budget",
+    "accounting",
+    "sdk",
+    "personal-finance",
+    "transactions",
+    "expense-tracker"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
